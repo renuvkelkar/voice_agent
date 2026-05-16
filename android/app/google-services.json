@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "665548562760",
+    "project_id": "agentic-devlopment",
+    "storage_bucket": "agentic-devlopment.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:665548562760:android:1104844103a6bd50efd37d",
+        "android_client_info": {
+          "package_name": "com.example.voice_agent"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAnJABuKQspFu5kdgenHUFbw7RUwHq3iX8"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
